@@ -1,0 +1,23 @@
+# ---- Catkin / ROS build artifacts ----
+/build/
+/devel/
+/install/
+/log/
+.catkin_workspace
+
+# ---- ROS bags (large recordings) ----
+*.bag
+
+# ---- Generated point clouds & run logs ----
+*.pcd
+src/realflight_modules/FAST-LIVO2/Log/
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- Editor / OS ----
+*.swp
+*~
+.DS_Store
